@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diensten | Klussenbedrijf Lepelaar Voorschoten</title>
+    <meta name="description" content="Een overzicht van onze diensten: verbouwing, bestrating, schilderwerk, maatwerkkasten, tuinaanleg, stucwerk en meer. Klussenbedrijf Lepelaar in Voorschoten.">
+    <link rel="canonical" href="https://pelejb.github.io/klussenbedrijflepelaar/diensten.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { cream: '#faf6ef', ink: '#1a1612', graphite: '#2d2620', amber: '#c2570c', sand: '#e8dcc4', bone: '#f1eade' } } }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #faf6ef; color: #1a1612; }
+        .display { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+        .paper { background-color: #faf6ef; background-image: radial-gradient(at 20% 30%, rgba(194,87,12,0.04) 0, transparent 50%), radial-gradient(at 80% 70%, rgba(74,82,64,0.04) 0, transparent 50%); }
+        .nav-blur { background: rgba(250,246,239,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .btn-primary { background: #1a1612; color: #faf6ef; transition: all 0.25s ease; }
+        .btn-primary:hover { background: #c2570c; transform: translateY(-1px); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .grain-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(26,22,18,0.2), transparent); }
+        .service-block {
+            background: #fff;
+            border: 1px solid rgba(26,22,18,0.08);
+            transition: all 0.3s ease;
+        }
+        .service-block:hover {
+            border-color: rgba(194,87,12,0.3);
+            box-shadow: 0 25px 50px -25px rgba(26,22,18,0.15);
+        }
+        .check-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: rgba(194,87,12,0.1);
+            color: #c2570c;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+    </style>
+</head>
+<body class="paper">
+
+    <!-- Top bar -->
+    <div class="bg-ink text-cream/80 text-xs">
+        <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+            <span>Schoolstraat 218b · Voorschoten</span>
+            <a href="tel:0611742075" class="text-amber font-medium hover:text-cream transition">06-11742075</a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-blur sticky top-0 z-50 border-b border-ink/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-ink text-cream rounded-full flex items-center justify-center display font-bold text-lg">L</div>
+                <div>
+                    <div class="display text-xl font-bold text-ink leading-tight">Klussenbedrijf Lepelaar</div>
+                    <div class="text-[10px] uppercase tracking-[0.2em] text-graphite/60 font-medium">Vakmanschap · Voorschoten</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-graphite hover:text-amber transition text-sm">Home</a>
+                <a href="diensten.html" class="text-ink font-medium text-sm border-b-2 border-amber pb-1">Diensten</a>
+                <a href="over-ons.html" class="text-graphite hover:text-amber transition text-sm">Over ons</a>
+                <a href="contact.html" class="text-graphite hover:text-amber transition text-sm">Contact</a>
+                <a href="tel:0611742075" class="btn-primary px-5 py-2.5 rounded-full text-sm font-medium">Bel direct</a>
+            </div>
+            <button id="menu-toggle" class="md:hidden text-ink" aria-label="Menu openen">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-ink/10 px-6 pb-4 bg-cream">
+            <a href="index.html" class="block py-3 text-graphite">Home</a>
+            <a href="diensten.html" class="block py-3 text-ink font-medium">Diensten</a>
+            <a href="over-ons.html" class="block py-3 text-graphite">Over ons</a>
+            <a href="contact.html" class="block py-3 text-graphite">Contact</a>
+            <a href="tel:0611742075" class="block mt-2 btn-primary text-center py-3 rounded-full font-medium">Bel 06-11742075</a>
+        </div>
+    </nav>
+
+    <!-- Page header -->
+    <header class="py-20 md:py-28">
+        <div class="max-w-5xl mx-auto px-6 text-center">
+            <div class="flex items-center gap-3 mb-6 justify-center">
+                <span class="w-12 h-px bg-amber"></span>
+                <span class="text-xs uppercase tracking-[0.25em] text-amber font-semibold">Onze diensten</span>
+                <span class="w-12 h-px bg-amber"></span>
+            </div>
+            <h1 class="display text-5xl md:text-7xl font-bold text-ink leading-[0.95] mb-6">
+                Wat we voor u<br><span class="italic text-amber">kunnen doen</span>.
+            </h1>
+            <p class="text-lg text-graphite/80 max-w-2xl mx-auto">
+                Van een ochtend werk tot een volledige verbouwing — wij pakken het aan. Hieronder een overzicht van wat we het meest doen. Staat uw klus er niet bij? Bel even, dan kijken we mee.
+            </p>
+        </div>
+    </header>
+
+    <!-- Services list -->
+    <section class="pb-24">
+        <div class="max-w-6xl mx-auto px-6 space-y-6">
+
+            <!-- 1 Verbouwing -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">01</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Verbouwing & renovatie</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Compleet of gedeeltelijk — wij coördineren het hele traject.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Doorbraken en wandverwijdering</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Dakkapellen plaatsen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Aanbouw en uitbouw</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Volledige woningrenovatie</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Verbouwing badkamer</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Keukenrenovatie</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 Bestrating -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">02</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Bestrating</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Strakke straatlegging die jaren meegaat.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Aanleg oprit</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Terras leggen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Tuinpaden en sierbestrating</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Klinkers, tegels en natuursteen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Herstraten en ophogen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Drainage en afwatering</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 Schilderwerk -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">03</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Schilderwerk</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Strak afgewerkt, mooie aflijning, kwaliteitsverf.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Buitenschilderwerk woning</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Kozijnen en deuren</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Binnen muren en plafonds</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Houtreparatie en grondwerk</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Behang verwijderen en plaatsen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Kleuradvies</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 Maatwerkkasten -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">04</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Maatwerk & timmerwerk</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Inbouw die exact past, gemaakt voor uw ruimte.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Inbouwkasten op maat</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Boekenkasten en wandmeubels</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Meterkast en bergingsoplossingen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Trapbekleding en aankleding</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Plinten en lijstwerk</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Deuren afhangen</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 Plafonds & wanden -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">05</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Plafonds & wanden</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Verlaagde plafonds, voorzetwanden en stucwerk.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Verlaagde plafonds plaatsen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Voorzetwanden gipsplaten</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Stucwerk binnen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Geluidsisolatie</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Spouwmuurisolatie advies</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Sierlijsten en koven</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 Tuinaanleg -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">06</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Tuinaanleg & onderhoud</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Van complete tuinrenovatie tot een nieuwe schutting.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Tuinrenovatie</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Schuttingen plaatsen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Beplanting en bestrating</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Kunstgras leggen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Vijvers en waterelementen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Buitenverlichting</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 Klein onderhoud -->
+            <div class="service-block rounded-3xl p-8 md:p-12 reveal">
+                <div class="grid md:grid-cols-12 gap-8 items-start">
+                    <div class="md:col-span-4">
+                        <div class="display text-6xl text-amber/30 font-bold mb-3">07</div>
+                        <h2 class="display text-3xl font-bold text-ink mb-3">Klein onderhoud</h2>
+                        <p class="text-graphite/70 text-sm leading-relaxed">Het lijstje dat al maanden ligt te wachten.</p>
+                    </div>
+                    <div class="md:col-span-8 grid sm:grid-cols-2 gap-3 text-sm">
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Ophangen en bevestigen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Slot vervangen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Reparaties hout en metaal</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Tegelwerk repareren</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Kitwerk vernieuwen</div>
+                        <div class="flex items-start gap-3"><span class="check-icon"><svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"/></svg></span> Klusmiddag op afroep</div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-20 bg-ink text-cream">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <h2 class="display text-4xl md:text-5xl font-bold mb-6 leading-tight">
+                Iets specifieks in gedachten?<br>
+                <span class="italic text-amber">We denken graag mee.</span>
+            </h2>
+            <p class="text-cream/70 mb-10 max-w-xl mx-auto">Het eerste advies is gratis. Bel even, dan komen we langs.</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:0611742075" class="bg-amber text-ink hover:bg-cream transition inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-medium text-lg">
+                    Bel 06-11742075
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-cream/30 text-cream font-medium hover:border-amber hover:text-amber transition text-lg">
+                    Stuur een bericht
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-cream/70 pt-16 pb-8 border-t border-cream/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 bg-amber text-ink rounded-full flex items-center justify-center display font-bold text-lg">L</div>
+                        <div>
+                            <div class="display text-xl font-bold text-cream">Klussenbedrijf Lepelaar</div>
+                            <div class="text-[10px] uppercase tracking-[0.2em] text-cream/50">Vakmanschap · Voorschoten</div>
+                        </div>
+                    </div>
+                    <p class="text-cream/60 text-sm leading-relaxed max-w-sm">Allround klussenbedrijf voor verbouwing, bestrating, schilderwerk, maatwerk en alles daartussenin.</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-amber mb-4 font-semibold">Navigatie</h4>
+                    <div class="flex flex-col gap-2 text-sm">
+                        <a href="index.html" class="hover:text-amber transition">Home</a>
+                        <a href="diensten.html" class="hover:text-amber transition">Diensten</a>
+                        <a href="over-ons.html" class="hover:text-amber transition">Over ons</a>
+                        <a href="contact.html" class="hover:text-amber transition">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-amber mb-4 font-semibold">Contact</h4>
+                    <div class="flex flex-col gap-2 text-sm">
+                        <a href="tel:0611742075" class="hover:text-amber transition">06-11742075</a>
+                        <span>Schoolstraat 218b</span>
+                        <span>2252 CP Voorschoten</span>
+                    </div>
+                </div>
+            </div>
+            <div class="grain-line w-full mb-6"></div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-cream/40">
+                <p>&copy; 2026 Klussenbedrijf Lepelaar</p>
+                <p class="display italic">Vakmanschap is geen kostenpost — het is een investering.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>

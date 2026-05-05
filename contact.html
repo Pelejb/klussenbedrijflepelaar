@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Klussenbedrijf Lepelaar Voorschoten</title>
+    <meta name="description" content="Neem contact op met Klussenbedrijf Lepelaar in Voorschoten. Bel 06-11742075 of stuur een bericht voor een vrijblijvende offerte.">
+    <link rel="canonical" href="https://pelejb.github.io/klussenbedrijflepelaar/contact.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { cream: '#faf6ef', ink: '#1a1612', graphite: '#2d2620', amber: '#c2570c', sand: '#e8dcc4', bone: '#f1eade' } } }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #faf6ef; color: #1a1612; }
+        .display { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+        .paper { background-color: #faf6ef; background-image: radial-gradient(at 20% 30%, rgba(194,87,12,0.04) 0, transparent 50%), radial-gradient(at 80% 70%, rgba(74,82,64,0.04) 0, transparent 50%); }
+        .nav-blur { background: rgba(250,246,239,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .btn-primary { background: #1a1612; color: #faf6ef; transition: all 0.25s ease; }
+        .btn-primary:hover { background: #c2570c; transform: translateY(-1px); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .grain-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(26,22,18,0.2), transparent); }
+        .form-input {
+            background: #fff;
+            border: 1px solid rgba(26,22,18,0.15);
+            color: #1a1612;
+            transition: all 0.2s ease;
+        }
+        .form-input:focus {
+            outline: none;
+            border-color: #c2570c;
+            box-shadow: 0 0 0 4px rgba(194,87,12,0.1);
+        }
+        .form-input::placeholder { color: rgba(26,22,18,0.4); }
+        .contact-card {
+            background: #fff;
+            border: 1px solid rgba(26,22,18,0.08);
+            transition: all 0.3s ease;
+        }
+        .contact-card:hover {
+            border-color: rgba(194,87,12,0.3);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="paper">
+
+    <!-- Top bar -->
+    <div class="bg-ink text-cream/80 text-xs">
+        <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+            <span>Schoolstraat 218b · Voorschoten</span>
+            <a href="tel:0611742075" class="text-amber font-medium hover:text-cream transition">06-11742075</a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-blur sticky top-0 z-50 border-b border-ink/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-ink text-cream rounded-full flex items-center justify-center display font-bold text-lg">L</div>
+                <div>
+                    <div class="display text-xl font-bold text-ink leading-tight">Klussenbedrijf Lepelaar</div>
+                    <div class="text-[10px] uppercase tracking-[0.2em] text-graphite/60 font-medium">Vakmanschap · Voorschoten</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-graphite hover:text-amber transition text-sm">Home</a>
+                <a href="diensten.html" class="text-graphite hover:text-amber transition text-sm">Diensten</a>
+                <a href="over-ons.html" class="text-graphite hover:text-amber transition text-sm">Over ons</a>
+                <a href="contact.html" class="text-ink font-medium text-sm border-b-2 border-amber pb-1">Contact</a>
+                <a href="tel:0611742075" class="btn-primary px-5 py-2.5 rounded-full text-sm font-medium">Bel direct</a>
+            </div>
+            <button id="menu-toggle" class="md:hidden text-ink" aria-label="Menu openen">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-ink/10 px-6 pb-4 bg-cream">
+            <a href="index.html" class="block py-3 text-graphite">Home</a>
+            <a href="diensten.html" class="block py-3 text-graphite">Diensten</a>
+            <a href="over-ons.html" class="block py-3 text-graphite">Over ons</a>
+            <a href="contact.html" class="block py-3 text-ink font-medium">Contact</a>
+            <a href="tel:0611742075" class="block mt-2 btn-primary text-center py-3 rounded-full font-medium">Bel 06-11742075</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="py-20 md:py-28">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <div class="flex items-center gap-3 mb-6 justify-center">
+                <span class="w-12 h-px bg-amber"></span>
+                <span class="text-xs uppercase tracking-[0.25em] text-amber font-semibold">Contact</span>
+                <span class="w-12 h-px bg-amber"></span>
+            </div>
+            <h1 class="display text-5xl md:text-7xl font-bold text-ink leading-[0.95] mb-6">
+                Laten we<br><span class="italic text-amber">kennismaken</span>.
+            </h1>
+            <p class="text-lg text-graphite/80 max-w-2xl mx-auto">
+                Bel even, stuur een bericht of kom langs. Eerste advies en offerte zijn altijd vrijblijvend.
+            </p>
+        </div>
+    </header>
+
+    <!-- Contact cards -->
+    <section class="pb-12">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-5">
+            <div class="contact-card rounded-2xl p-8 text-center reveal">
+                <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-amber/10 border border-amber/20 flex items-center justify-center">
+                    <svg class="w-7 h-7 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+                </div>
+                <div class="text-xs uppercase tracking-[0.2em] text-graphite/60 mb-2 font-semibold">Telefoon</div>
+                <a href="tel:0611742075" class="display text-2xl font-bold text-ink hover:text-amber transition">06-11742075</a>
+                <p class="text-sm text-graphite/60 mt-3">Direct contact met de vakman</p>
+            </div>
+
+            <div class="contact-card rounded-2xl p-8 text-center reveal" style="transition-delay: 0.1s">
+                <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-amber/10 border border-amber/20 flex items-center justify-center">
+                    <svg class="w-7 h-7 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                </div>
+                <div class="text-xs uppercase tracking-[0.2em] text-graphite/60 mb-2 font-semibold">Adres</div>
+                <div class="display text-xl font-bold text-ink">Schoolstraat 218b</div>
+                <p class="text-sm text-graphite/60 mt-1">2252 CP Voorschoten</p>
+            </div>
+
+            <div class="contact-card rounded-2xl p-8 text-center reveal" style="transition-delay: 0.2s">
+                <div class="w-14 h-14 mx-auto mb-5 rounded-full bg-amber/10 border border-amber/20 flex items-center justify-center">
+                    <svg class="w-7 h-7 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                </div>
+                <div class="text-xs uppercase tracking-[0.2em] text-graphite/60 mb-2 font-semibold">Bereikbaarheid</div>
+                <div class="display text-xl font-bold text-ink">Ma–Za</div>
+                <p class="text-sm text-graphite/60 mt-1">Op afspraak</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Form -->
+    <section class="py-20">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-12 gap-12">
+            <div class="md:col-span-5 reveal">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-12 h-px bg-amber"></span>
+                    <span class="text-xs uppercase tracking-[0.25em] text-amber font-semibold">Stuur bericht</span>
+                </div>
+                <h2 class="display text-4xl font-bold text-ink leading-tight mb-6">
+                    Vertel ons<br>over uw <span class="italic text-amber">project</span>.
+                </h2>
+                <p class="text-graphite/80 leading-relaxed mb-8">
+                    Vul het formulier in of bel direct. Hoe meer u over de klus vertelt, hoe gerichter we kunnen reageren.
+                </p>
+                <div class="space-y-3 text-sm">
+                    <div class="flex items-center gap-3 text-graphite">
+                        <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        Reactie binnen één werkdag
+                    </div>
+                    <div class="flex items-center gap-3 text-graphite">
+                        <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        Vrijblijvend en gratis advies
+                    </div>
+                    <div class="flex items-center gap-3 text-graphite">
+                        <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+                        Heldere offerte op maat
+                    </div>
+                </div>
+            </div>
+
+            <div class="md:col-span-7 reveal">
+                <form class="bg-white border border-ink/10 rounded-3xl p-8 md:p-10 space-y-5" onsubmit="handleSubmit(event)">
+                    <div class="grid sm:grid-cols-2 gap-4">
+                        <div>
+                            <label for="name" class="text-xs uppercase tracking-wider text-graphite/70 font-semibold mb-2 block">Naam</label>
+                            <input id="name" name="name" type="text" required class="form-input w-full px-4 py-3 rounded-xl text-sm" placeholder="Uw naam">
+                        </div>
+                        <div>
+                            <label for="phone" class="text-xs uppercase tracking-wider text-graphite/70 font-semibold mb-2 block">Telefoon</label>
+                            <input id="phone" name="phone" type="tel" class="form-input w-full px-4 py-3 rounded-xl text-sm" placeholder="06 …">
+                        </div>
+                    </div>
+                    <div>
+                        <label for="email" class="text-xs uppercase tracking-wider text-graphite/70 font-semibold mb-2 block">E-mail</label>
+                        <input id="email" name="email" type="email" required class="form-input w-full px-4 py-3 rounded-xl text-sm" placeholder="naam@email.nl">
+                    </div>
+                    <div>
+                        <label for="subject" class="text-xs uppercase tracking-wider text-graphite/70 font-semibold mb-2 block">Soort klus</label>
+                        <select id="subject" name="subject" class="form-input w-full px-4 py-3 rounded-xl text-sm">
+                            <option value="">Maak een keuze</option>
+                            <option>Verbouwing of renovatie</option>
+                            <option>Bestrating</option>
+                            <option>Schilderwerk</option>
+                            <option>Maatwerk / timmerwerk</option>
+                            <option>Plafonds en wanden</option>
+                            <option>Tuinaanleg</option>
+                            <option>Klein onderhoud</option>
+                            <option>Anders</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label for="message" class="text-xs uppercase tracking-wider text-graphite/70 font-semibold mb-2 block">Bericht</label>
+                        <textarea id="message" name="message" rows="5" required class="form-input w-full px-4 py-3 rounded-xl text-sm resize-none" placeholder="Vertel kort waar het over gaat …"></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary w-full px-6 py-4 rounded-full font-medium flex items-center justify-center gap-2">
+                        Verstuur bericht
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+                    </button>
+                    <p class="text-xs text-graphite/60 text-center pt-2">
+                        Of bel direct: <a href="tel:0611742075" class="text-amber font-medium hover:underline">06-11742075</a>
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map placeholder -->
+    <section class="pb-24">
+        <div class="max-w-6xl mx-auto px-6 reveal">
+            <div class="rounded-3xl overflow-hidden border border-ink/10 shadow-lg">
+                <iframe
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=4.4348%2C52.1185%2C4.4598%2C52.1335&amp;layer=mapnik&amp;marker=52.1260%2C4.4473"
+                    class="w-full h-[420px]"
+                    style="border:0"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Locatie Klussenbedrijf Lepelaar">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-cream/70 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 bg-amber text-ink rounded-full flex items-center justify-center display font-bold text-lg">L</div>
+                        <div>
+                            <div class="display text-xl font-bold text-cream">Klussenbedrijf Lepelaar</div>
+                            <div class="text-[10px] uppercase tracking-[0.2em] text-cream/50">Vakmanschap · Voorschoten</div>
+                        </div>
+                    </div>
+                    <p class="text-cream/60 text-sm leading-relaxed max-w-sm">Allround klussenbedrijf voor verbouwing, bestrating, schilderwerk, maatwerk en alles daartussenin.</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-amber mb-4 font-semibold">Navigatie</h4>
+                    <div class="flex flex-col gap-2 text-sm">
+                        <a href="index.html" class="hover:text-amber transition">Home</a>
+                        <a href="diensten.html" class="hover:text-amber transition">Diensten</a>
+                        <a href="over-ons.html" class="hover:text-amber transition">Over ons</a>
+                        <a href="contact.html" class="hover:text-amber transition">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-amber mb-4 font-semibold">Contact</h4>
+                    <div class="flex flex-col gap-2 text-sm">
+                        <a href="tel:0611742075" class="hover:text-amber transition">06-11742075</a>
+                        <span>Schoolstraat 218b</span>
+                        <span>2252 CP Voorschoten</span>
+                    </div>
+                </div>
+            </div>
+            <div class="grain-line w-full mb-6"></div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-cream/40">
+                <p>&copy; 2026 Klussenbedrijf Lepelaar</p>
+                <p class="display italic">Vakmanschap is geen kostenpost — het is een investering.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        function handleSubmit(e) {
+            e.preventDefault();
+            const form = e.target;
+            const name = form.name.value;
+            const phone = form.phone.value;
+            const email = form.email.value;
+            const subject = form.subject.value;
+            const message = form.message.value;
+            const body = `Naam: ${name}%0D%0ATelefoon: ${phone}%0D%0AE-mail: ${email}%0D%0ASoort klus: ${subject}%0D%0A%0D%0A${message}`;
+            window.location.href = `mailto:info@klussenbedrijflepelaar.nl?subject=Aanvraag van ${encodeURIComponent(name)}&body=${body}`;
+        }
+    </script>
+</body>
+</html>

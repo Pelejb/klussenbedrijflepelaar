@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Over ons | Klussenbedrijf Lepelaar Voorschoten</title>
+    <meta name="description" content="Klussenbedrijf Lepelaar — een allround vakman uit Voorschoten met oog voor detail en respect voor uw woning. Persoonlijk, eerlijk en kundig.">
+    <link rel="canonical" href="https://pelejb.github.io/klussenbedrijflepelaar/over-ons.html">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: { extend: { colors: { cream: '#faf6ef', ink: '#1a1612', graphite: '#2d2620', amber: '#c2570c', sand: '#e8dcc4', bone: '#f1eade' } } }
+        }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background: #faf6ef; color: #1a1612; }
+        .display { font-family: 'Fraunces', serif; letter-spacing: -0.02em; }
+        .paper { background-color: #faf6ef; background-image: radial-gradient(at 20% 30%, rgba(194,87,12,0.04) 0, transparent 50%), radial-gradient(at 80% 70%, rgba(74,82,64,0.04) 0, transparent 50%); }
+        .nav-blur { background: rgba(250,246,239,0.85); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .btn-primary { background: #1a1612; color: #faf6ef; transition: all 0.25s ease; }
+        .btn-primary:hover { background: #c2570c; transform: translateY(-1px); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+        .grain-line { height: 1px; background: linear-gradient(90deg, transparent, rgba(26,22,18,0.2), transparent); }
+        .portrait-pattern {
+            background:
+                linear-gradient(135deg, rgba(26,22,18,0.7), rgba(194,87,12,0.4)),
+                repeating-linear-gradient(45deg, #c2570c 0px, #c2570c 2px, transparent 2px, transparent 22px),
+                #2d2620;
+        }
+        .quote-mark {
+            font-family: 'Fraunces', serif;
+            font-size: 8rem;
+            line-height: 0.7;
+            color: #c2570c;
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="paper">
+
+    <!-- Top bar -->
+    <div class="bg-ink text-cream/80 text-xs">
+        <div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap items-center justify-between gap-2">
+            <span>Schoolstraat 218b · Voorschoten</span>
+            <a href="tel:0611742075" class="text-amber font-medium hover:text-cream transition">06-11742075</a>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-blur sticky top-0 z-50 border-b border-ink/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3">
+                <div class="w-11 h-11 bg-ink text-cream rounded-full flex items-center justify-center display font-bold text-lg">L</div>
+                <div>
+                    <div class="display text-xl font-bold text-ink leading-tight">Klussenbedrijf Lepelaar</div>
+                    <div class="text-[10px] uppercase tracking-[0.2em] text-graphite/60 font-medium">Vakmanschap · Voorschoten</div>
+                </div>
+            </a>
+            <div class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="text-graphite hover:text-amber transition text-sm">Home</a>
+                <a href="diensten.html" class="text-graphite hover:text-amber transition text-sm">Diensten</a>
+                <a href="over-ons.html" class="text-ink font-medium text-sm border-b-2 border-amber pb-1">Over ons</a>
+                <a href="contact.html" class="text-graphite hover:text-amber transition text-sm">Contact</a>
+                <a href="tel:0611742075" class="btn-primary px-5 py-2.5 rounded-full text-sm font-medium">Bel direct</a>
+            </div>
+            <button id="menu-toggle" class="md:hidden text-ink" aria-label="Menu openen">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </button>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden border-t border-ink/10 px-6 pb-4 bg-cream">
+            <a href="index.html" class="block py-3 text-graphite">Home</a>
+            <a href="diensten.html" class="block py-3 text-graphite">Diensten</a>
+            <a href="over-ons.html" class="block py-3 text-ink font-medium">Over ons</a>
+            <a href="contact.html" class="block py-3 text-graphite">Contact</a>
+            <a href="tel:0611742075" class="block mt-2 btn-primary text-center py-3 rounded-full font-medium">Bel 06-11742075</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="py-20 md:py-28">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-12 gap-12 items-center">
+            <div class="md:col-span-7 reveal">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-12 h-px bg-amber"></span>
+                    <span class="text-xs uppercase tracking-[0.25em] text-amber font-semibold">Over Lepelaar</span>
+                </div>
+                <h1 class="display text-5xl md:text-7xl font-bold text-ink leading-[0.95] mb-6">
+                    Een vakman die<br><span class="italic text-amber">trots</span> is op zijn werk.
+                </h1>
+                <p class="text-lg md:text-xl text-graphite/80 leading-relaxed">
+                    Klussenbedrijf Lepelaar is een allround klusbedrijf uit Voorschoten. Geen grote organisatie met lagen tussenpersonen — gewoon een vakman die direct met u meedenkt en zelf aan de slag gaat.
+                </p>
+            </div>
+            <div class="md:col-span-5 reveal">
+                <div class="aspect-[4/5] portrait-pattern rounded-2xl shadow-2xl relative overflow-hidden">
+                    <div class="absolute inset-0 flex items-end p-8">
+                        <div>
+                            <div class="text-cream/60 text-xs uppercase tracking-[0.25em] mb-2">Gevestigd in</div>
+                            <div class="display text-cream text-4xl font-bold">Voorschoten</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Story -->
+    <section class="py-20">
+        <div class="max-w-3xl mx-auto px-6 reveal">
+            <div class="quote-mark mb-2">"</div>
+            <p class="display text-2xl md:text-3xl text-ink leading-relaxed mb-8">
+                Wij geloven dat een goed klusbedrijf herkenbaar is aan het werk dat het achterlaat — niet aan de mooie woorden.
+            </p>
+            <div class="space-y-6 text-graphite/80 leading-relaxed text-lg">
+                <p>
+                    Daarom is Klussenbedrijf Lepelaar opgezet rond één principe: doe het zoals u het bij uzelf thuis zou doen. Met aandacht. Met de juiste materialen. En met respect voor de woning waar u in leeft.
+                </p>
+                <p>
+                    We zijn allround en dat is geen toeval. Wij merkten dat klanten vaak twee, drie verschillende bedrijven moesten bellen voor één klus. Dus zorgen wij dat alles uit één hand kan: bestrating, schilderwerk, maatwerk, plafonds, tuinaanleg — u belt één nummer en wij regelen het.
+                </p>
+                <p>
+                    Of het nu gaat om een kleine reparatie of een complete verbouwing: we komen langs, kijken mee, geven eerlijk advies en maken een heldere offerte. Pas als u akkoord bent, gaan we aan de slag.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Values -->
+    <section class="py-20 bg-bone/40 border-y border-ink/10">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16 reveal">
+                <div class="flex items-center gap-3 mb-6 justify-center">
+                    <span class="w-12 h-px bg-amber"></span>
+                    <span class="text-xs uppercase tracking-[0.25em] text-amber font-semibold">Hoe we werken</span>
+                    <span class="w-12 h-px bg-amber"></span>
+                </div>
+                <h2 class="display text-4xl md:text-5xl font-bold text-ink leading-tight">Vier dingen waar we voor staan.</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <div class="bg-cream border border-ink/10 rounded-2xl p-8 reveal">
+                    <div class="display text-amber text-5xl font-bold mb-3">01</div>
+                    <h3 class="display text-2xl font-bold text-ink mb-2">Eerlijk advies</h3>
+                    <p class="text-graphite/70 leading-relaxed">Soms is een kleine reparatie genoeg waar anderen meteen alles willen vervangen. Wij denken in oplossingen die bij uw situatie passen, niet in onze omzet.</p>
+                </div>
+                <div class="bg-cream border border-ink/10 rounded-2xl p-8 reveal" style="transition-delay: 0.1s">
+                    <div class="display text-amber text-5xl font-bold mb-3">02</div>
+                    <h3 class="display text-2xl font-bold text-ink mb-2">Heldere prijzen</h3>
+                    <p class="text-graphite/70 leading-relaxed">Een offerte met regels die u snapt. Wat we afspreken, betaalt u. Onverwachte tegenvallers? Bellen we eerst — niemand wordt graag verrast bij de eindfactuur.</p>
+                </div>
+                <div class="bg-cream border border-ink/10 rounded-2xl p-8 reveal" style="transition-delay: 0.2s">
+                    <div class="display text-amber text-5xl font-bold mb-3">03</div>
+                    <h3 class="display text-2xl font-bold text-ink mb-2">Netjes werken</h3>
+                    <p class="text-graphite/70 leading-relaxed">We dekken af, ruimen elke dag op en leveren schoon op. U woont er — wij zijn te gast. Daar gedragen we ons ook naar.</p>
+                </div>
+                <div class="bg-cream border border-ink/10 rounded-2xl p-8 reveal" style="transition-delay: 0.3s">
+                    <div class="display text-amber text-5xl font-bold mb-3">04</div>
+                    <h3 class="display text-2xl font-bold text-ink mb-2">Op tijd opleveren</h3>
+                    <p class="text-graphite/70 leading-relaxed">Een planning is geen suggestie. We zeggen wat we doen en doen wat we zeggen. Loopt het uit? Dan hoort u dat van ons, niet andersom.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach split -->
+    <section class="py-24">
+        <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="reveal">
+                <div class="flex items-center gap-3 mb-6">
+                    <span class="w-12 h-px bg-amber"></span>
+                    <span class="text-xs uppercase tracking-[0.25em] text-amber font-semibold">Voor wie wij werken</span>
+                </div>
+                <h2 class="display text-4xl md:text-5xl font-bold text-ink leading-tight mb-6">
+                    Particulier en <span class="italic text-amber">zakelijk</span>.
+                </h2>
+                <p class="text-graphite/80 leading-relaxed text-lg mb-4">
+                    Of u nu thuis een wand wilt verzetten, een nieuwe oprit wilt laten leggen, of als bedrijf op zoek bent naar een vaste partner voor onderhoud — we denken graag mee.
+                </p>
+                <p class="text-graphite/80 leading-relaxed text-lg">
+                    Voor verhuurders en VvE's verzorgen we ook reguliere onderhoudsklussen. Belt u even, dan maken we een afspraak.
+                </p>
+            </div>
+            <div class="reveal">
+                <div class="bg-ink text-cream rounded-3xl p-10">
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 pb-4 border-b border-cream/10">
+                            <div class="w-12 h-12 rounded-full bg-amber/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+                            </div>
+                            <div>
+                                <div class="display font-bold text-cream">Particulieren</div>
+                                <div class="text-cream/60 text-sm">Woningeigenaren in de regio</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 pb-4 border-b border-cream/10">
+                            <div class="w-12 h-12 rounded-full bg-amber/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+                            </div>
+                            <div>
+                                <div class="display font-bold text-cream">VvE's</div>
+                                <div class="text-cream/60 text-sm">Onderhoud gemeenschappelijke ruimtes</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 pb-4 border-b border-cream/10">
+                            <div class="w-12 h-12 rounded-full bg-amber/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            </div>
+                            <div>
+                                <div class="display font-bold text-cream">Bedrijven</div>
+                                <div class="text-cream/60 text-sm">Kantoor- en bedrijfspanden</div>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-amber/20 flex items-center justify-center">
+                                <svg class="w-6 h-6 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 100 4m0-4v2m0-6V4"/></svg>
+                            </div>
+                            <div>
+                                <div class="display font-bold text-cream">Verhuurders</div>
+                                <div class="text-cream/60 text-sm">Onderhoud en mutatieklussen</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="py-24">
+        <div class="max-w-4xl mx-auto px-6 text-center reveal">
+            <h2 class="display text-4xl md:text-6xl font-bold text-ink leading-tight mb-6">
+                Komen we eens<br><span class="italic text-amber">kennismaken</span>?
+            </h2>
+            <p class="text-lg text-graphite/80 mb-10 max-w-2xl mx-auto">
+                Een goed gesprek begint met een belletje. Vrijblijvend en zonder verplichtingen.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:0611742075" class="btn-primary inline-flex items-center justify-center gap-3 px-8 py-4 rounded-full font-medium text-lg">
+                    Bel 06-11742075
+                </a>
+                <a href="contact.html" class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full border border-ink/20 text-ink font-medium hover:border-amber hover:text-amber transition text-lg">
+                    Stuur een bericht
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-ink text-cream/70 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-10 mb-12">
+                <div class="md:col-span-2">
+                    <div class="flex items-center gap-3 mb-5">
+                        <div class="w-11 h-11 bg-amber text-ink rounded-full flex items-center justify-center display font-bold text-lg">L</div>
+                        <div>
+                            <div class="display text-xl font-bold text-cream">Klussenbedrijf Lepelaar</div>
+                            <div class="text-[10px] uppercase tracking-[0.2em] text-cream/50">Vakmanschap · Voorschoten</div>
+                        </div>
+                    </div>
+                    <p class="text-cream/60 text-sm leading-relaxed max-w-sm">Allround klussenbedrijf voor verbouwing, bestrating, schilderwerk, maatwerk en alles daartussenin.</p>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-amber mb-4 font-semibold">Navigatie</h4>
+                    <div class="flex flex-col gap-2 text-sm">
+                        <a href="index.html" class="hover:text-amber transition">Home</a>
+                        <a href="diensten.html" class="hover:text-amber transition">Diensten</a>
+                        <a href="over-ons.html" class="hover:text-amber transition">Over ons</a>
+                        <a href="contact.html" class="hover:text-amber transition">Contact</a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-xs uppercase tracking-[0.2em] text-amber mb-4 font-semibold">Contact</h4>
+                    <div class="flex flex-col gap-2 text-sm">
+                        <a href="tel:0611742075" class="hover:text-amber transition">06-11742075</a>
+                        <span>Schoolstraat 218b</span>
+                        <span>2252 CP Voorschoten</span>
+                    </div>
+                </div>
+            </div>
+            <div class="grain-line w-full mb-6"></div>
+            <div class="flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-cream/40">
+                <p>&copy; 2026 Klussenbedrijf Lepelaar</p>
+                <p class="display italic">Vakmanschap is geen kostenpost — het is een investering.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
